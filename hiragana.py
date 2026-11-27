@@ -37,3 +37,4 @@ if mistakes:
     print("Practice these again", mistakes)
 else:
     print("Perfect score! No mistakes!")
+input("\nPress Enter to exit...")
